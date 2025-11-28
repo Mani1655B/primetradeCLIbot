@@ -1,0 +1,1 @@
+"""PrimeTrade CLI Bot package."""
